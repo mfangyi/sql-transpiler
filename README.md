@@ -12,10 +12,11 @@ You can try the app directly in your browser:
 
 ## Features
 
-- **Multi-Dialect Support**: Transpile between dozens of SQL dialects.
-- **Formatting Options**: Pretty-print your SQL for better readability.
-- **Identification**: Automatically identify and quote identifiers.
-- **Interactive UI**: Real-time transpilation with a clean, modern interface.
+- **Side-by-Side Editors**: Source SQL on the left, transpiled result on the right — no scrolling back and forth.
+- **Real-Time Transpilation**: Results update automatically as you type, with statement count and timing shown in a live status badge.
+- **Multi-Dialect Support**: Transpile between 30+ SQL dialects with friendly names, plus a one-click ⇄ button to swap source and target.
+- **Formatting Options**: Toggle pretty-printing, identifier quoting, and indentation width from the toolbar.
+- **Quality-of-Life**: Built-in example query, one-click copy, and `.sql` download of the result.
 
 ## How to run it on your own machine
 
